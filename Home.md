@@ -1,3 +1,7 @@
+Based on
+[https://github.com/f616/raspberrypi_oled_stats#readme](https://github.com/f616/raspberrypi_oled_stats#readme)
+
+
 Welcome to the raspberrypi_oled_stats wiki!
 
 This file is from User f616 guide for using a 0.96" display on a Raspberry Pi
